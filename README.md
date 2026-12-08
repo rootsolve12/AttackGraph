@@ -1,12 +1,12 @@
-# AttackGraph 4.2 — guided demonstration
-Open index.html in a browser, or open the standalone HTML release. No installation required. For local hosting: python -m http.server 8000 then visit http://localhost:8000. Run engine regression tests with node test.js.
-1. Select Combined enterprise, then Configure attack.
-2. Keep default weaknesses and choose a remediation budget of 2.
-3. Run simulation & compare. Expected: 3 to 0 paths, 3 to 0 critical targets, peak score 92 to 0. Budget 1 yields 3 to 1 paths; peak score remains 92.
-4. Edit settings and rerun; the baseline is captured afresh from the configured input, never overwritten by the proposed fixes.
-This guided interface uses the existing 12 synthetic presets and fixed topology layouts. Custom topology editing from 4.1 is not included in this simplified interface. No real exploitation or attack probability measurement. For GitHub Pages upload index.html, engine.js, comparison.js and ui.js to the publishing root.
+# AttackGraph 4.3
+ITA1427 Ethical Hacking capstone — synthetic enterprise attack simulation.
 
-## Online demo
-https://rootsolve12.github.io/AttackGraph/
+## Run
+Open https://rootsolve12.github.io/AttackGraph/ or download index.html and open it in a browser. No installation required.
 
-The published index.html is self-contained. Download it and open directly in a browser for offline use.
+## Demo
+1. Enterprise assets: select Combined enterprise or Hardened enterprise.
+2. Run attack simulation: review or change synthetic weaknesses and access policies, then click Run simulated attack.
+3. Results: inspect highlighted exposure paths, critical assets reached, successful and blocked transitions.
+
+Combined enterprise defaults: three critical exposure paths and six successful modelled transitions. Hardened enterprise: no critical exposure paths. DFS enumerates paths; BFS evaluates reachability. No real exploitation, scanning, remediation, or report export is performed.
