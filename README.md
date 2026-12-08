@@ -1,12 +1,12 @@
-# AttackGraph 4.3
-ITA1427 Ethical Hacking capstone — synthetic enterprise attack simulation.
+# AttackGraph 4.4
+ITA1427 Ethical Hacking — Graph-based enterprise security exposure analysis.
 
 ## Run
-Open https://rootsolve12.github.io/AttackGraph/ or download index.html and open it in a browser. No installation required.
+Open https://rootsolve12.github.io/AttackGraph/ or download index.html and open it in a browser.
 
-## Demo
-1. Enterprise assets: select Combined enterprise or Hardened enterprise.
-2. Run attack simulation: review or change synthetic weaknesses and access policies, then click Run simulated attack.
-3. Results: inspect highlighted exposure paths, critical assets reached, successful and blocked transitions.
+## Demonstration
+1. Select Combined enterprise on Enterprise assets.
+2. Continue to Attack lab and click Launch attack simulation. Vulnerabilities are supplied by the scenario.
+3. Watch the progressive execution timeline and final critical exposure findings. Replay or change enterprise to compare scenarios.
 
-Combined enterprise defaults: three critical exposure paths and six successful modelled transitions. Hardened enterprise: no critical exposure paths. DFS enumerates paths; BFS evaluates reachability. No real exploitation, scanning, remediation, or report export is performed.
+Combined defaults: six successful modelled transitions, three critical targets and three critical paths. Hardened and isolated scenarios demonstrate blocked access. DFS enumerates paths; BFS evaluates reachability. Animation replays computed events, not real traffic. Scores are heuristic. No live exploitation, remediation optimizer or reporting in this edition.
